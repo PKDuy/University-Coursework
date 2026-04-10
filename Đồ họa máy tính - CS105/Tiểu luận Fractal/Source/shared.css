@@ -1,0 +1,154 @@
+/* ============================================
+   SHARED STYLES - Fractal CS105
+   ============================================ */
+
+/* === RESET & BASE === */
+body { 
+    margin: 0; 
+    overflow: hidden; 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    background-color: #000;
+}
+
+canvas { 
+    width: 100vw; 
+    height: 100vh; 
+    display: block; 
+}
+
+/* === UI PANEL === */
+#ui { 
+    position: absolute; 
+    top: 20px; 
+    left: 20px; 
+    color: #eee; 
+    background: rgba(0, 0, 0, 0.85); 
+    padding: 20px; 
+    border-radius: 12px; 
+    border: 1px solid #00d4ff;
+    width: 340px; 
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    z-index: 10;
+}
+
+#ui.no-pointer { 
+    pointer-events: none; 
+}
+
+h2 { 
+    margin: 0 0 15px 0; 
+    color: #00d4ff; 
+    font-size: 1.4em; 
+    border-bottom: 2px solid #00d4ff; 
+    padding-bottom: 5px; 
+}
+
+p { 
+    margin: 10px 0; 
+    font-size: 0.95em; 
+}
+
+hr.divider {
+    border: 0.5px solid #444; 
+    margin: 15px 0;
+}
+
+/* === CONTROLS === */
+#controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #00ffcc;
+    font-size: 0.9em;
+}
+
+select, button {
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    border: 1px solid rgba(0, 212, 255, 0.4);
+    border-radius: 6px;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+select:hover, button:hover {
+    background: rgba(0, 212, 255, 0.2);
+    border-color: #00d4ff;
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.3);
+}
+
+select:focus, button:focus {
+    outline: none;
+    border-color: #00ffcc;
+}
+
+select option {
+    background: #111;
+    color: #fff;
+}
+
+/* === SLIDER GROUP === */
+.slider-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slider-group label {
+    color: #00ffcc;
+    font-size: 0.9em;
+    min-width: 45px;
+}
+
+input[type="range"] {
+    width: 140px;
+    accent-color: #00d4ff;
+    background: transparent;
+    cursor: pointer;
+}
+
+#depthValue {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #ffcc00;
+    min-width: 22px;
+    text-align: center;
+}
+
+/* === INFO DISPLAY === */
+#info {
+    font-size: 0.85em; 
+    color: #00d4ff; 
+    margin-top: 15px; 
+    line-height: 1.5;
+    min-height: 40px;
+}
+
+/* === KEYBOARD HINTS (Mandelbrot) === */
+.key { 
+    color: #00ffcc; 
+    font-weight: bold; 
+    background: rgba(255,255,255,0.1); 
+    padding: 2px 6px; 
+    border-radius: 4px; 
+    border: 1px solid rgba(0,255,204,0.3); 
+}
+
+#modeName { 
+    color: #ffcc00; 
+    font-weight: bold; 
+}
+
+#hint p {
+    font-size: 0.85em; 
+    color: #00d4ff; 
+    margin-top: 15px; 
+    line-height: 1.4;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS105 - Lab 04: Three.js Basic Scene</title>
+    <style>
+        /* Đảm bảo toàn màn hình và không hiện thanh cuộn */
+        body { 
+            margin: 0; 
+            padding: 0;
+            overflow: hidden; 
+            background-color: #000;
+        }
+        /* Hiển thị hướng dẫn nhỏ ở góc màn hình (Điểm cộng chuyên nghiệp) */
+        #instructions {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: white;
+            font-family: sans-serif;
+            background: rgba(0,0,0,0.5);
+            padding: 10px;
+            border-radius: 5px;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="instructions">
+        <b>Lab 04: Three.js Simple Scene</b><br>
+        Object: Box & Plane<br>
+        Status: Running...
+    </div>
+
+    <script src="libs/three.min.js"></script>
+    <script src="libs/OrbitControls.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
